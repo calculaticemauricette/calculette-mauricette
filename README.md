@@ -1,4 +1,4 @@
-# Calculatrice Mauricette
+# Calculette Mauricette
 
 Calculatrice gratuite pour calculer les heures de travail, les heures supplémentaires et les feuilles de temps.
 
