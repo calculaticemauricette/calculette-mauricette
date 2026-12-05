@@ -2,7 +2,7 @@
 
 Calculatrice gratuite pour calculer les heures de travail, les heures supplémentaires et les feuilles de temps.
 
-👉 Site web : https://calculatricemauricette.fr/
+👉 Site web : https://calculaticemauricette.fr/
 
 ## Fonctionnalités
 
